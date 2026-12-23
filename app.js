@@ -100,6 +100,10 @@ app.use((req, res, next) => {
     next();
 });
 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
+
 /*app.get("/demoUser", async (req, res) => {
     let fakeUSer = new User({
         email: "student@gmail.com",
